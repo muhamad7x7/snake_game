@@ -5,7 +5,7 @@ namespace Constants {
     constexpr int WINDOW_WIDTH = 800;
     constexpr int WINDOW_HEIGHT = 600;
     constexpr int FRAME_RATE = 60;
-    
+        
     // Grid settings
     constexpr int CELL_SIZE = 25;
     constexpr int GRID_WIDTH = 28;
